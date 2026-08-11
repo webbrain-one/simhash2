@@ -1,3 +1,5 @@
+
+
 [![Gem Version](https://badge.fury.io/rb/simhash2.svg)](https://badge.fury.io/rb/simhash2)
 [![Code Climate](https://codeclimate.com/github/armchairtheorist/simhash2/badges/gpa.svg)](https://codeclimate.com/github/armchairtheorist/simhash2)
 [![Build Status](https://travis-ci.org/armchairtheorist/simhash2.svg?branch=master)](https://travis-ci.org/armchairtheorist/simhash2)
@@ -33,6 +35,7 @@ simhash1 = Simhash.generate(str1) # => 86798109229625320
 simhash2 = Simhash.generate(str2) # => 13921220612431195624
 
 Simhash.hamming_distance(simhash1, simhash2) # => 8
+Simhash.similarity(str1, str2) # => 0.875
 ```
 
 ## Performance
